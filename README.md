@@ -1,4 +1,4 @@
-# 🏊 PoolBook — Swimming Pool Booking App
+# 🏊 ZXpool — Swimming Pool Booking App
 
 A simple, no-authentication swimming pool booking application built with **React + Vite** (frontend), **FastAPI** (backend), and **PostgreSQL** (database).
 

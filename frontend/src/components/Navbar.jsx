@@ -9,7 +9,7 @@ function Navbar() {
         <nav className="navbar">
             <div className="navbar-inner container">
                 <Link to="/" className="navbar-brand">
-                    🏊 PoolBook
+                    🏊 ZXpool
                 </Link>
                 <div className="navbar-links">
                     <Link to="/" className="nav-link">Home</Link>

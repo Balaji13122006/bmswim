@@ -1,4 +1,4 @@
-const API_BASE = "http://localhost:8001";
+const API_BASE = "http://localhost:8000";
 
 export async function fetchPools({ search, date, start_time, min_price, max_price, page = 1, page_size = 12 } = {}) {
     const params = new URLSearchParams();

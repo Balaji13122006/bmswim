@@ -8,7 +8,7 @@ from .routers import pools, bookings, auth
 # Create all tables on startup (for development convenience)
 Base.metadata.create_all(bind=engine)
 
-app = FastAPI(title="Swimming Pool Booking API", version="1.0.0")
+app = FastAPI(title="ZXpool API", version="1.0.0")
 
 # CORS — allow Vite dev server
 app.add_middleware(
