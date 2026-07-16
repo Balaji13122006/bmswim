@@ -1,0 +1,63 @@
+.slot-picker {
+    margin: 1.5rem 0;
+}
+
+.slot-picker h3 {
+    margin-bottom: 0.75rem;
+}
+
+.slot-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 0.6rem;
+}
+
+.slot-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0.7rem 0.5rem;
+    border: 2px solid var(--border);
+    border-radius: 8px;
+    background: #fff;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.slot-btn:hover:not(:disabled) {
+    border-color: var(--primary);
+    background: #e0f2fe;
+}
+
+.slot-btn.selected {
+    border-color: var(--primary);
+    background: #caf0f8;
+    box-shadow: 0 0 0 2px var(--primary);
+}
+
+.slot-btn.full {
+    opacity: 0.4;
+    cursor: not-allowed;
+    text-decoration: line-through;
+}
+
+.slot-time {
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.slot-avail {
+    font-size: 0.75rem;
+    color: var(--success);
+    margin-top: 0.2rem;
+}
+
+.slot-btn.full .slot-avail {
+    color: var(--danger);
+}
+
+.no-slots {
+    color: var(--text-light);
+    font-style: italic;
+    padding: 1rem 0;
+}

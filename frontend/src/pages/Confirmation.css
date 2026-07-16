@@ -1,0 +1,115 @@
+.confirmation-page {
+    display: flex;
+    justify-content: center;
+    padding-top: 2rem;
+}
+
+.confirmation-card {
+    background: var(--surface);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    max-width: 600px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.confirmation-header {
+    background: linear-gradient(135deg, var(--success), #1b4332);
+    color: #fff;
+    text-align: center;
+    padding: 2rem 1.5rem;
+}
+
+.confirmation-header.cancelled {
+    background: linear-gradient(135deg, #dc2626, #991b1b);
+}
+
+.check-icon {
+    font-size: 3rem;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.confirmation-header h1 {
+    font-size: 1.6rem;
+    margin-bottom: 0.25rem;
+}
+
+.booking-ref {
+    font-size: 1.05rem;
+    opacity: 0.9;
+}
+
+.confirmation-details {
+    padding: 1.5rem;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.65rem 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.detail-row:last-child {
+    border-bottom: none;
+}
+
+.detail-label {
+    color: var(--text-light);
+    font-weight: 500;
+}
+
+.detail-value {
+    font-weight: 600;
+    text-align: right;
+}
+
+.detail-row.total {
+    background: #f0fdf4;
+    margin: 0.5rem -0.5rem;
+    padding: 0.75rem 0.5rem;
+    border-radius: 6px;
+    font-size: 1.15rem;
+}
+
+.detail-row.total .detail-value {
+    color: var(--success);
+}
+
+.status-badge {
+    background: #d1fae5;
+    color: var(--success);
+    padding: 0.2rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.status-badge.cancelled {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.confirmation-actions {
+    text-align: center;
+    padding: 0 1.5rem 1.5rem;
+}
+
+.confirmation-actions .btn {
+    width: 100%;
+    padding: 0.85rem;
+    font-size: 1.1rem;
+}
+
+.cancel-booking-btn {
+    margin-top: 0.75rem;
+    border-color: #dc2626 !important;
+    color: #dc2626 !important;
+}
+
+.cancel-booking-btn:hover {
+    background: #dc2626 !important;
+    color: #fff !important;
+}
